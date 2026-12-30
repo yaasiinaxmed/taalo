@@ -1,0 +1,56 @@
+export const heritage =
+  "https://www.hornheritage.org/mogadishus-vanishing-heritage/";
+export const exhibits = [
+  [
+    "Daljirka",
+    "Daljirka Daahsoon",
+    "Tomb of the Unknown Soldier",
+    "Piazza 4 Novembre · Guriga Hooyooyinka",
+    "Taalladani waxay xusuus u tahay askartii Soomaaliyeed ee naftooda u huray dalkooda ee aan magacyadooda la aqoon. Xiddigta iyo calamada ku wareegsan waxay astaan u yihiin midnimada qaranka.",
+    "This memorial honours the unnamed soldiers who gave their lives for Somalia. The star and flags surrounding the obelisk in this interpretation represent national unity.",
+    "https://en.wikipedia.org/wiki/Daljirka_Dahsoon",
+    "https://mapcarta.com/N4340149892",
+    "https://mogadishuairport.com/en/explore/daljirka-dahsoon",
+  ],
+  [
+    "Sayidka",
+    "Sayid Maxamed Cabdulle Xasan",
+    "Sayyid Mohammed Abdullah Hassan",
+    "Baarlamaankii hore · Villa Somalia",
+    "Sayidku wuxuu ahaa gabyaa iyo hoggaamiyihii Daraawiishta. Dabayaaqadii qarnigii 19aad iyo horraantii qarnigii 20aad ayuu hoggaamiyey halgankii gumaysi diidka ahaa.",
+    "A poet and leader of the Dervish movement, the Sayyid led resistance to colonial rule in the late 19th and early 20th centuries. The mounted figure recalls his role as a military leader.",
+  ],
+  [
+    "Xaawo Taako",
+    "Xaawo Taako",
+    "Hawa Tako",
+    "Golaha Murtida · National Theatre",
+    "Xaawo Taako waxay ku geeriyootay dhacdooyinkii Muqdisho ee Janaayo 1948. Waxaa lagu xusuustaa geesinimadeeda iyo doorkii haweenku ku lahaayeen halgankii gobannimada.",
+    "Hawa Tako died during the clashes in Mogadishu in January 1948. Her memory honours the courage and participation of women in Somalia’s independence movement.",
+    "https://sketchfab.com/3d-models/xaawo-taako-3f38698a24c642b4a4b31acbd8da0e06",
+  ],
+  [
+    "Dhagaxtuur",
+    "Dhagaxtuur",
+    "The Stone Thrower",
+    "Isgoyska Dhagaxtuur · Dhagaxtuur Junction",
+    "Taallada Dhagaxtuur waxay astaan u tahay iska caabbintii gumaysiga. Taalladu waxay xusuusinaysaa doorkii shacabka ee halgankii xorriyadda.",
+    "Dhagaxtuur commemorates popular resistance to colonial rule. The figure high above the square recalls the role ordinary people played in the struggle for independence.",
+  ],
+  [
+    "Axmed Gurey",
+    "Axmed Gurey",
+    "Imam Ahmad ibn Ibrahim al-Ghazi",
+    "KM4 · Muqdisho",
+    "Imaam Axmed Gurey wuxuu ahaa hoggaamiye ka tirsanaa saldanaddii Cadal qarnigii 16aad. Wuxuu hoggaamiyey duullaanno saameeyey taariikhda Geeska Afrika.",
+    "Imam Ahmad was a 16th-century leader of the Adal Sultanate. His military campaigns against the Ethiopian Empire reshaped the history of the Horn of Africa.",
+  ],
+  [
+    "SYL",
+    "Ururka Dhallinyarada Soomaaliyeed",
+    "Somali Youth League",
+    "Bartamaha Muqdisho · Central Mogadishu",
+    "Sannadkii 1943 ayay 13 dhallinyaro ahi Muqdisho ku aasaaseen naadigii markii dambe noqday SYL. Taallada waxaa lagu gartaa xarfaha buluugga ah ee SYL iyo dhallinyarada buugga akhrinaysa.",
+    "In 1943, thirteen young people in Mogadishu founded the club that became the Somali Youth League. The blue SYL letters support a platform bearing a young reader and the Somali flag.",
+  ],
+];
